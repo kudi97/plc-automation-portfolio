@@ -9,6 +9,7 @@ a control narrative, and a test plan, so you can review the work without install
 |#|Project|Platform|Status|
 |-|-|-|-|
 |01|[Automatic Glass Cutting and Polishing](schneider-ecostruxure/01-glass-cutting-polishing/)|Schneider EcoStruxure Machine Expert Basic (TM221C24R)|Program complete|
+|02|[Fish Feeding System](schneider-ecostruxure/02-fish-feeding-system/)|Schneider EcoStruxure Machine Expert Basic (TM221C24R)|Program complete|
 
 More projects will be added here as they are finished.
 
